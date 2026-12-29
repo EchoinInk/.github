@@ -1,82 +1,131 @@
-<div align="center">
-
 # Echo in Ink
 
-### Creative technology studio building thoughtful digital products where design, storytelling, and software converge.
+**A different kind of creative technology studio.**
 
-<br />
+Independent by design. Curious by nature.
+
+We design and build digital products, intelligent systems and meaningful experiences at the intersection of creativity, technology and human behaviour.
+
+Based in Auckland, Aotearoa New Zealand.
+
+[Studio](https://echoin.ink) · [Our Products](#our-products) · [Digital Intelligence](#digital-intelligence) · [Capabilities](#studio-capabilities) · [Get in Touch](mailto:hello@echoin.ink)
+
+---
+
+## The Studio
+
+Echo in Ink is an independent creative technology studio bringing together creative direction, product strategy, design, engineering and emerging technology.
+
+We develop our own products, explore new approaches to digital interaction and work with organisations to create more thoughtful, capable and resilient digital systems.
+
+We believe design and engineering belong in the same conversation. That technology should serve people. And that the most interesting work often happens between disciplines.
+
+Our work is grounded in four interconnected practices:
 
 **Strategy × Design × Engineering × Storytelling**
 
-<br />
-
-[Explore Projects](#featured-projects) · [Our Capabilities](#studio-capabilities) · [Technology](#technology) · [Work With Us](#work-with-echo-in-ink)
-
-</div>
-
 ---
 
-## About Echo in Ink
+## Our Products
 
-Echo in Ink is an independent creative technology studio focused on designing and developing meaningful digital experiences, intelligent products, and scalable software systems.
-
-We bring together strategic thinking, visual design, product development, storytelling, and emerging technology to create products that are useful, distinctive, and built to last.
-
-Our work spans:
-
-* Brand strategy and digital identity
-* Product design and software development
-* AI-powered tools and intelligent systems
-* Modern web and mobile applications
-* Design systems and creative technology
-* Experimental interfaces and digital experiences
-
-We explore the space between creativity and engineering—combining strong ideas, thoughtful design, and maintainable technology.
-
----
-
-## Featured Projects
+An evolving ecosystem of independently developed products, each exploring a different relationship between people, technology and intelligence.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Codexia
+### Mmielo
 
-**AI-powered coding intelligence platform**
+**Life, at your own pace.**
 
-Codexia is an autonomous software development platform designed to understand codebases, plan changes, execute structured workflows, verify outcomes, and support the long-term evolution of complex software projects.
+A thoughtful personal planning companion designed around the realities of everyday life.
 
-#### Core focus areas
+Mmielo brings together planning, routines, responsibilities and personal organisation through an accessible, adaptable and emotionally considerate experience.
 
-* Autonomous agent architecture
-* Codebase and workspace intelligence
-* AI-assisted planning and execution
-* Workflow orchestration
-* Verification and validation
-* Developer automation
-* Long-running task systems
+**Product focus**
+
+- Personal planning and organisation
+- Neurodivergent-inclusive design
+- Routines and everyday responsibilities
+- Personal wellbeing
+- Adaptive interaction
+- Native mobile experiences
+
+**Status:** In development
 
 </td>
 <td width="50%" valign="top">
 
-### Lumo
+### Eryli
 
-**ADHD life planning and wellbeing platform**
+**Connected business intelligence and automation.**
 
-Lumo is a gentle productivity and life-planning platform designed for neurodivergent minds.
+An intelligent business operations platform bringing together business management, workflow automation, configurable interfaces and embedded AI.
 
-It helps people manage tasks, routines, habits, meals, health, budgeting, appointments, and everyday responsibilities without adding unnecessary pressure, shame, or overwhelm.
+Eryli is designed to help organisations connect their information, processes and people within a coherent digital environment.
 
-#### Core focus areas
+**Product focus**
 
-* Personal productivity
-* Neurodivergent-friendly design
-* Habit and routine systems
-* Health and wellbeing
-* Mobile product development
-* Human-centred interaction design
-* Accessible and emotionally considerate UX
+- Business operations and ERP
+- Visual workflow automation
+- Configurable application interfaces
+- Connected business information
+- Embedded artificial intelligence
+- Human oversight and governance
+
+**Status:** In development
+
+[Explore Eryli](https://eryli.com)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Siar
+
+**See what intelligence costs.**
+
+An independent application designed to make AI usage, consumption and costs easier to understand.
+
+Siar brings clarity to the increasingly complex relationship between artificial intelligence, usage allowances, computational resources and financial expenditure.
+
+**Product focus**
+
+- AI usage intelligence
+- Token and consumption analysis
+- Cost transparency
+- Usage visualisation
+- Local data processing
+- Cross-platform development
+
+**Status:** Preparing for release
+
+[Explore Siar](https://siar.echoin.ink)
+
+</td>
+<td width="50%" valign="top">
+
+### Digital Intelligence
+
+**Understand. Protect. Improve.**
+
+A commercial service and technology division focused on helping organisations understand and improve their digital presence.
+
+Digital Intelligence combines structured assessment, automation, technical analysis and human expertise to deliver meaningful, evidence-based recommendations.
+
+**Service focus**
+
+- Website Intelligence
+- SEO and AI discoverability
+- Digital privacy
+- AI governance
+- Digital accessibility
+- Continuous monitoring
+
+**Status:** Preparing for commercial launch
+
+[Explore Website Intelligence](https://echoin.ink/website-intelligence)
 
 </td>
 </tr>
@@ -84,15 +133,39 @@ It helps people manage tasks, routines, habits, meals, health, budgeting, appoin
 
 ---
 
-## Echo in Ink Studio
+## Digital Intelligence
 
-### Creative technology, product design, and digital development
+Digital Intelligence is the commercial assessment, research and advisory division of Echo in Ink.
 
-Echo in Ink Studio is the commercial and creative foundation of the organisation.
+It brings together independently developed assessment technology, structured methodologies and human expertise to help organisations make better-informed decisions about their digital environments.
 
-We work with founders, creatives, independent businesses, and growing teams to translate ideas into clear identities, thoughtful digital products, and reliable software systems.
+### Website Intelligence
 
-Our approach connects strategy, design, and implementation from the beginning—reducing the gap between how a product is imagined and how it is ultimately built.
+Evidence-led website assessments that explore how effectively a website performs, communicates, protects its visitors and supports its intended audience.
+
+Assessment areas include:
+
+- Technical health and performance
+- Search visibility
+- Accessibility
+- Privacy and consent
+- Security and configuration
+- Content and usability
+- Digital experience
+
+### SEO & AI Discoverability
+
+Understanding how organisations are discovered across traditional search engines, AI-powered search experiences and emerging information ecosystems.
+
+### Digital Privacy & AI Governance
+
+Supporting responsible digital practices through privacy assessments, consent management, data protection and thoughtful AI adoption.
+
+### Digital Accessibility
+
+Identifying barriers to digital participation and helping organisations create more inclusive, accessible experiences.
+
+Our approach prioritises evidence, clarity and practical improvement over automated scores alone.
 
 ---
 
@@ -102,146 +175,146 @@ Our approach connects strategy, design, and implementation from the beginning—
 <tr>
 <td width="33%" valign="top">
 
-### Brand and Strategy
+### Strategy & Identity
 
-* Brand strategy
-* Positioning
-* Identity systems
-* Messaging frameworks
-* Digital brand implementation
-* Creative direction
-
-</td>
-<td width="33%" valign="top">
-
-### Product and Design
-
-* Product strategy
-* UX and UI design
-* Design systems
-* Prototyping
-* Interaction design
-* Accessibility reviews
+- Creative direction
+- Brand strategy
+- Visual identity
+- Product positioning
+- Digital strategy
+- Editorial direction
+- Experience strategy
 
 </td>
 <td width="33%" valign="top">
 
-### Software Development
+### Design & Experience
 
-* Websites and web applications
-* Mobile application development
-* AI integrations
-* API development
-* Workflow automation
-* Refactoring and optimisation
+- Product design
+- UX and UI design
+- Design systems
+- Interaction design
+- Digital storytelling
+- Accessible experiences
+- Prototyping
+
+</td>
+<td width="33%" valign="top">
+
+### Engineering & Intelligence
+
+- Web applications
+- Native applications
+- Software architecture
+- AI integration
+- Workflow automation
+- Cloud infrastructure
+- Digital assessment systems
 
 </td>
 </tr>
 </table>
 
+Our capabilities are interconnected rather than isolated disciplines. We consider how a product looks, behaves, communicates, operates and evolves as part of the same design problem.
+
 ---
 
-## Technology
+## Technology & Engineering
 
-Our projects are built using modern, maintainable technologies selected according to the needs of each product.
+We select technologies according to the needs of each product, rather than imposing a single technology stack across every project.
 
-### Frontend
+### Web & Interface Engineering
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=000000)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=nextdotjs\&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square\&logo=expo\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)
+- TypeScript and JavaScript
+- React
+- Next.js
+- Astro
+- Modern CSS
+- Accessible component architecture
+- Responsive and adaptive interfaces
+- Design token systems
 
-* TypeScript
-* JavaScript
-* React
-* Next.js
-* React Native
-* Expo
-* Tailwind CSS
-* Modern CSS
-* Accessible component systems
+### Native & Cross-Platform Applications
 
-### Backend and Infrastructure
+- Swift
+- SwiftUI
+- Apple platform development
+- React Native and Expo
+- Cross-platform application architecture
+- Native platform integrations
+- Local-first application development
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square\&logo=supabase\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square\&logo=vercel\&logoColor=white)
+### Backend & Cloud Infrastructure
 
-* Node.js
-* Python
-* FastAPI
-* REST APIs
-* Supabase
-* PostgreSQL
-* Serverless infrastructure
-* Cloud deployment platforms
+- Node.js
+- Python
+- PostgreSQL
+- Supabase
+- Cloudflare Workers
+- Cloudflare R2
+- Serverless infrastructure
+- API architecture
+- Background processing and queues
 
-### AI and Intelligent Systems
+### Artificial Intelligence & Automation
 
-* Large language model integrations
-* Autonomous agent architecture
-* AI workflow orchestration
-* Local model infrastructure
-* Retrieval and context systems
-* Intelligent automation
-* Developer tooling
-* Validation and verification pipelines
+- Large language model integration
+- Context and retrieval systems
+- Intelligent workflow orchestration
+- Local model infrastructure
+- Structured automation
+- Human-in-the-loop systems
+- AI usage and cost intelligence
+- Evaluation and verification
 
-### Product and Design
+### Quality & Delivery
 
-* Product strategy
-* UX and UI design
-* Design systems
-* Prototyping
-* Interaction design
-* Accessibility
-* Brand implementation
-* Responsive web and mobile design
+- Automated testing
+- Continuous integration
+- Browser and device qualification
+- Visual regression testing
+- Accessibility testing
+- Security and dependency assessment
+- Performance measurement
+- Release and deployment verification
 
 ---
 
 ## Engineering Principles
 
-We approach software as a long-term system rather than a collection of isolated features.
+We treat software as an evolving system, not simply a collection of features.
 
-### Architecture first
+### Intentional architecture
 
-We preserve clear boundaries between systems and avoid coupling unrelated responsibilities.
+Clear responsibilities, meaningful boundaries and technical decisions that support the long-term direction of a product.
 
-### Maintainability over shortcuts
+### Maintainability
 
-We prefer clean abstractions, readable code, and durable solutions over temporary fixes.
+Readable code, understandable systems, documented decisions and solutions that remain practical as products evolve.
 
-### Incremental evolution
+### Appropriate complexity
 
-We improve products in deliberate stages without introducing unnecessary rewrites.
+Technology should solve the problem at hand without creating unnecessary infrastructure, dependencies or operational burden.
 
-### Appropriate scalability
+### Accessibility and inclusion
 
-We design systems that can grow without adding premature complexity.
+Accessibility is a fundamental product requirement. Inclusive design begins with understanding people, not completing a compliance checklist.
 
-### Accessibility by default
+### Privacy and security
 
-Accessibility is treated as a core product requirement rather than a final-stage addition.
+Responsible data handling, proportionate access, secure defaults and transparent information practices.
 
-### Design and implementation alignment
+### Human-centred intelligence
 
-We keep visual systems, interaction patterns, and technical implementation closely connected.
+Artificial intelligence should strengthen human capability, creativity and judgement while preserving meaningful oversight and control.
 
-### Human-centred AI
+### Evidence-led development
 
-We use AI to strengthen human judgement, creativity, and capability—not replace them.
+Changes should be supported by testing, verification and observable outcomes rather than assumptions.
 
-### Understandable systems
+### Deliberate evolution
 
-Software should remain navigable and maintainable as its features, contributors, and responsibilities expand.
+Products develop through considered iteration, preserving what works while creating space for improvement.
 
 ---
 
@@ -249,116 +322,118 @@ Software should remain navigable and maintainable as its features, contributors,
 
 > Technology should feel human.
 
-We believe the strongest digital products exist at the intersection of:
+We believe the most meaningful digital products are created when visual identity, interaction, engineering and purpose are considered together.
+
+A product should do more than function.
+
+It should communicate clearly, respect the people using it, express a distinctive identity and remain capable of evolving without losing its character.
+
+We are interested in the relationship between the visible and invisible parts of technology: the interface someone experiences, the systems supporting it, and the decisions connecting them.
+
+Good design makes those relationships feel coherent.
+
+---
+
+## Research & Exploration
+
+Alongside commercial work and product development, Echo in Ink explores emerging ideas across creative technology.
+
+Our areas of interest include:
+
+- Human-centred artificial intelligence
+- Intelligent business systems
+- Configurable digital environments
+- Personal organisation and cognitive accessibility
+- Creative computing
+- Digital identity and expression
+- Responsible automation
+- Local-first and privacy-conscious software
+- AI transparency and accountability
+- Narrative-driven digital experiences
+
+Not every exploration becomes a product. Some become experiments, methodologies, design principles or foundations for future work.
+
+Curiosity is part of the studio's infrastructure.
+
+---
+
+## Repository Standards
+
+Repositories within the Echo in Ink organisation follow a shared set of development and documentation principles, adapted to the requirements of each project.
+
+Where applicable, repositories maintain:
+
+- Project overview and development status
+- Architecture documentation
+- Application requirements
+- Design system documentation
+- Local development instructions
+- Environment configuration guidance
+- Testing and qualification procedures
+- Security and privacy considerations
+- Deployment and release instructions
+- Recovery and rollback procedures
+- Documented architectural decisions
+- Product roadmaps
+
+Project-specific documentation remains the authoritative source for implementation details, requirements and technical decisions.
+
+---
+
+## Repository Organisation
+
+The Echo in Ink GitHub organisation supports the development of:
+
+- Independent studio products
+- Public-facing websites
+- Commercial service platforms
+- Shared technical infrastructure
+- Internal development tools
+- Design systems
+- Research and prototypes
+- Experimental technology
+
+Some repositories are public. Others remain private to protect intellectual property, development environments, commercial systems and unpublished product work.
+
+Repository visibility does not necessarily reflect a project's development status.
+
+---
+
+## Working With Echo in Ink
+
+We work with organisations, founders, independent businesses and collaborators who value thoughtful design, technical integrity and meaningful digital experiences.
+
+Our commercial work spans digital strategy, product development, creative technology, intelligent systems and digital assessment services.
+
+We welcome conversations around:
+
+- New digital products
+- Existing product evolution
+- Digital transformation
+- Brand and experience development
+- Intelligent workflows and automation
+- Website and digital presence improvement
+- Research and creative collaboration
+- Long-term development partnerships
+
+**Studio:** [echoin.ink](https://echoin.ink)
+
+**Enquiries:** [hello@echoin.ink](mailto:hello@echoin.ink)
+
+---
 
 <div align="center">
 
-### Strategy × Design × Engineering × Storytelling
-
-</div>
-
-A successful product should not only function correctly.
-
-It should:
-
-* Communicate clearly
-* Feel intentional
-* Support the people using it
-* Reflect a distinctive point of view
-* Remain maintainable over time
-* Adapt as the product and its audience evolve
-
-Every Echo in Ink project is an opportunity to create something useful, thoughtful, and enduring.
-
----
-
-## What We Are Building
-
-Echo in Ink is developing a growing ecosystem of products, platforms, and creative technology experiments.
-
-Current areas of exploration include:
-
-* Autonomous software development systems
-* Neurodivergent-friendly productivity tools
-* Emotionally intelligent digital products
-* Creative AI applications
-* Design-led developer tools
-* Personal knowledge and planning systems
-* Brand and identity technology
-* Human-centred automation
-* Reflective and narrative-driven digital experiences
-
----
-
-## Project Standards
-
-Repositories within the Echo in Ink organisation aim to include:
-
-* Clear project documentation
-* Maintainable repository structures
-* Environment configuration guidance
-* Local development instructions
-* Production build instructions
-* Deployment guidance
-* Accessible interface implementation
-* Consistent naming and formatting
-* Scalable architectural boundaries
-* Transparent project status and roadmap information
-
-Each project may be at a different stage of development, from early experimentation to production-ready release.
-
----
-
-## Work With Echo in Ink
-
-Echo in Ink is available for selected freelance, contract, and collaborative projects.
-
-We can support:
-
-* New website and web application development
-* Mobile application development
-* Existing product improvements
-* AI integrations and intelligent workflows
-* UX and interface implementation
-* Design system development
-* API integrations
-* Technical product strategy
-* Codebase cleanup and refactoring
-* Prototypes and early-stage product builds
-* Long-term product development partnerships
-
-For project enquiries, collaborations, or conversations about our work, connect through the Echo in Ink organisation or official studio channels.
-
----
-
-## Organisation Repositories
-
-Our repositories include a combination of:
-
-* Production applications
-* Open-source tools
-* Internal platform foundations
-* Portfolio projects
-* Design systems
-* Technical experiments
-* Product research and prototypes
-
-Browse the repositories within this organisation to follow current development.
-
----
-
-<div align="center">
-
-## Building the future, one thoughtful system at a time.
-
-<br />
+### Different disciplines. One studio.
 
 **Echo in Ink**
 
 Creative Technology · Digital Products · Intelligent Systems
 
-<br />
+Independent. Design-led. Human-centred.
 
-© Echo in Ink
+Auckland · Aotearoa New Zealand
+
+© Echo in Ink Design and Technology Limited
 
 </div>
